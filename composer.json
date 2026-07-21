@@ -2,7 +2,10 @@
     "name": "tractorcow/silverstripe-sitemap2",
     "description": "Better, simpler sitemap module for SilverStripe",
     "type": "silverstripe-vendormodule",
-    "keywords": ["silverstripe", "sitemap"],
+    "keywords": [
+        "silverstripe",
+        "sitemap"
+    ],
     "license": "BSD-3-Clause",
     "authors": [
         {
@@ -14,9 +17,9 @@
         "issues": "https://github.com/tractorcow/silverstripe-sitemap2/issues"
     },
     "require": {
-        "silverstripe/framework": "^4",
-        "silverstripe/cms": "^4",
-        "silverstripe/vendor-plugin": "^1.0"
+        "silverstripe/framework": "^4 || ^5",
+        "silverstripe/cms": "^4 || ^5",
+        "silverstripe/vendor-plugin": "^1 || ^2"
     },
     "autoload": {
         "psr-4": {
@@ -25,7 +28,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "4.x-dev"
+            "dev-4": "4.x-dev"
         },
         "expose": [
             "css",
